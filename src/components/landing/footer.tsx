@@ -25,8 +25,7 @@ export default function Footer() {
               <ShieldHalf className="h-5 w-5 text-primary" />
               <span className="font-bold">Revealek</span>
             </Link>
-            <p className="text-sm text-muted-foreground">Reveal. Secure. Evolve.</p>
-            <p className="text-sm text-muted-foreground mt-2">© 2025 Revealek. All rights reserved.</p>
+            <p className="text-sm text-muted-foreground">© 2025 Revealek. All rights reserved.</p>
           </div>
           <div className="flex items-center space-x-6">
             <Link href="#" aria-label="X (formerly Twitter)" className="text-muted-foreground hover:text-primary transition-colors">
