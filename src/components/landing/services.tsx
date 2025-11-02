@@ -31,7 +31,7 @@ export default function Services() {
         <div className="max-w-3xl mx-auto text-center">
           <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl font-headline">Our Services</h2>
           <p className="mt-4 text-lg text-muted-foreground">
-            A complete platform for proactive security.
+            See what attackers see, before they do.
           </p>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mt-16">
