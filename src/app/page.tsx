@@ -1,5 +1,6 @@
 import Header from '@/components/landing/header';
 import Hero from '@/components/landing/hero';
+import WhyChooseUs from '@/components/landing/why-choose-us';
 import About from '@/components/landing/about';
 import Features from '@/components/landing/features';
 import Contact from '@/components/landing/contact';
@@ -12,6 +13,7 @@ export default function Home() {
       <Header />
       <main className="flex-grow">
         <Hero />
+        <WhyChooseUs />
         <About />
         <Services />
         <Features />
