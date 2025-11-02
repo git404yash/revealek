@@ -2,7 +2,6 @@ import Header from '@/components/landing/header';
 import Hero from '@/components/landing/hero';
 import About from '@/components/landing/about';
 import Features from '@/components/landing/features';
-import AiDemo from '@/components/landing/ai-demo';
 import Contact from '@/components/landing/contact';
 import Footer from '@/components/landing/footer';
 
@@ -14,7 +13,6 @@ export default function Home() {
         <Hero />
         <About />
         <Features />
-        <AiDemo />
         <Contact />
       </main>
       <Footer />
