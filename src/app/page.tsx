@@ -1,3 +1,23 @@
+import Header from '@/components/landing/header';
+import Hero from '@/components/landing/hero';
+import About from '@/components/landing/about';
+import Features from '@/components/landing/features';
+import AiDemo from '@/components/landing/ai-demo';
+import Contact from '@/components/landing/contact';
+import Footer from '@/components/landing/footer';
+
 export default function Home() {
-  return <></>;
+  return (
+    <div className="flex flex-col min-h-screen">
+      <Header />
+      <main className="flex-grow">
+        <Hero />
+        <About />
+        <Features />
+        <AiDemo />
+        <Contact />
+      </main>
+      <Footer />
+    </div>
+  );
 }
