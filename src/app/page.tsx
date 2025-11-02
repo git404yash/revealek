@@ -4,6 +4,7 @@ import About from '@/components/landing/about';
 import Features from '@/components/landing/features';
 import Contact from '@/components/landing/contact';
 import Footer from '@/components/landing/footer';
+import Services from '@/components/landing/services';
 
 export default function Home() {
   return (
@@ -12,6 +13,7 @@ export default function Home() {
       <main className="flex-grow">
         <Hero />
         <About />
+        <Services />
         <Features />
         <Contact />
       </main>
