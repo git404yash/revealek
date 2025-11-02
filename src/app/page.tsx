@@ -6,6 +6,7 @@ import Features from '@/components/landing/features';
 import Contact from '@/components/landing/contact';
 import Footer from '@/components/landing/footer';
 import Services from '@/components/landing/services';
+import CaseStudies from '@/components/landing/case-studies';
 
 export default function Home() {
   return (
@@ -17,6 +18,7 @@ export default function Home() {
         <About />
         <Services />
         <Features />
+        <CaseStudies />
         <Contact />
       </main>
       <Footer />
