@@ -9,7 +9,7 @@ const services = [
   },
   {
     icon: <CloudCog className="h-10 w-10 text-primary" />,
-    title: 'Cloud Exposure Monitoring',
+    title: 'External Risk Detection',
     description: 'Monitor your cloud environments for misconfigured storage, open ports, or forgotten resources. Revealek automatically detects risky configurations that could lead to data leaks or unauthorized access.',
   },
   {
