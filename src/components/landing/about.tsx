@@ -14,14 +14,6 @@ const objectives = [
     icon: <Rocket className="h-8 w-8 text-primary" />,
     title: 'Make attack surface management affordable and accessible',
   },
-  {
-    icon: <DatabaseZap className="h-8 w-8 text-primary" />,
-    title: 'Reduce cloud cost by removing stale resources',
-  },
-  {
-    icon: <FileText className="h-8 w-8 text-primary" />,
-    title: 'Generation of reports with actionable insights',
-  },
 ];
 
 export default function About() {
@@ -32,16 +24,8 @@ export default function About() {
           <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl font-headline">Our Mission</h2>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-12 max-w-6xl mx-auto">
-          {objectives.slice(0,3).map((obj, index) => (
+          {objectives.map((obj, index) => (
             <Card key={index} className="bg-card/50 border-border/50 hover:border-primary/50 hover:bg-card transition-all duration-300 transform hover:-translate-y-1">
-              <CardHeader className="flex flex-row items-center gap-4">
-                {obj.icon}
-                <CardTitle className="text-lg font-medium">{obj.title}</CardTitle>
-              </CardHeader>
-            </Card>
-          ))}
-           {objectives.slice(3,5).map((obj, index) => (
-            <Card key={index} className="lg:col-start-2 bg-card/50 border-border/50 hover:border-primary/50 hover:bg-card transition-all duration-300 transform hover:-translate-y-1 lg:[&:nth-child(2)]:col-start-3">
               <CardHeader className="flex flex-row items-center gap-4">
                 {obj.icon}
                 <CardTitle className="text-lg font-medium">{obj.title}</CardTitle>
