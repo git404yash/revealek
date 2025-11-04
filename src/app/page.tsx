@@ -13,9 +13,9 @@ export default function Home() {
       <Header />
       <main className="flex-grow">
         <Hero />
-        <WhyChooseUs />
         <About />
         <Services />
+        <WhyChooseUs />
         <CaseStudies />
         <Contact />
       </main>
