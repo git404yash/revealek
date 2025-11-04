@@ -25,12 +25,17 @@ export default function About() {
         </div>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16 max-w-4xl mx-auto">
           {objectives.map((obj, index) => (
-            <div key={index} className="flex flex-col items-center text-center">
-              <div className="flex items-center justify-center w-40 h-40 rounded-full bg-card/50 border-2 border-border/50 hover:border-primary/50 hover:bg-card transition-all duration-300 transform hover:-translate-y-1 mb-4">
-                {obj.icon}
-              </div>
-              <h3 className="text-lg font-medium text-foreground">{obj.title}</h3>
-            </div>
+            <Card
+              key={index}
+              className="bg-card/50 border-border/50 hover:border-primary/50 hover:bg-card transition-all duration-300 transform hover:-translate-y-1"
+            >
+              <CardHeader className="flex flex-col items-center text-center">
+                <div className="flex items-center justify-center w-24 h-24 rounded-lg bg-card border-2 border-border/50 mb-4">
+                  {obj.icon}
+                </div>
+                <CardTitle className="text-lg">{obj.title}</CardTitle>
+              </CardHeader>
+            </Card>
           ))}
         </div>
       </div>
