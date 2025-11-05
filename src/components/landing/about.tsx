@@ -1,5 +1,5 @@
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { Minimize, Rocket, ShieldCheck, Coins } from 'lucide-react';
+import { ShieldMinus, Rocket, ShieldCheck, Coins } from 'lucide-react';
 
 const objectives = [
   {
@@ -8,7 +8,7 @@ const objectives = [
     description: 'Identify security vulnerabilities and misconfigurations across your infrastructure',
   },
   {
-    icon: <Minimize className="h-10 w-10 text-primary" />,
+    icon: <ShieldMinus className="h-10 w-10 text-primary" />,
     title: 'Reduce attack surface for infrastructure',
     description: 'Minimize exposure points and strengthen your security posture',
   },
