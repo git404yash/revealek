@@ -1,6 +1,6 @@
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
-import { ShieldHalf } from 'lucide-react';
+import { Cloud } from 'lucide-react';
 import { Separator } from '@/components/ui/separator';
 
 export default function Header() {
@@ -9,7 +9,7 @@ export default function Header() {
       <div className="container mx-auto flex h-14 max-w-screen-2xl items-center justify-between px-4">
         <div className="flex items-center space-x-4">
           <Link href="/" className="flex items-center space-x-2">
-            <ShieldHalf className="h-6 w-6 text-primary" />
+            <Cloud className="h-6 w-6 text-primary" />
             <span className="font-bold text-lg">Revealek</span>
           </Link>
           <Separator orientation="vertical" className="h-6" />

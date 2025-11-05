@@ -1,4 +1,4 @@
-import { ShieldHalf, Linkedin, Mail } from 'lucide-react';
+import { Cloud, Linkedin, Mail } from 'lucide-react';
 import Link from 'next/link';
 
 const XIcon = (props: React.SVGProps<SVGSVGElement>) => (
@@ -22,7 +22,7 @@ export default function Footer() {
         <div className="flex flex-col sm:flex-row justify-between items-center gap-6">
           <div className="text-center sm:text-left">
             <Link href="/" className="flex items-center justify-center sm:justify-start space-x-2 mb-2">
-              <ShieldHalf className="h-5 w-5 text-primary" />
+              <Cloud className="h-5 w-5 text-primary" />
               <span className="font-bold">Revealek</span>
             </Link>
             <p className="text-sm text-muted-foreground">© 2025 Revealek. All rights reserved.</p>
